@@ -1,0 +1,181 @@
+followup_id,college_id,coord_id,date,response,next_followup_date,remarks
+F00001,CLG019,C005,2026-10-05,Call Later,2026-10-12,Waiting for reply
+F00002,CLG009,C005,2026-10-16,Call Later,2026-10-28,Waiting for reply
+F00003,CLG017,C004,2026-10-21,No Response,2026-10-26,Completed
+F00004,CLG007,C005,2026-09-21,No Response,2026-09-25,Completed
+F00005,CLG004,C005,2026-09-10,Registered,2026-09-14,Waiting for reply
+F00006,CLG026,C002,2026-10-01,No Response,2026-10-13,Completed
+F00007,CLG050,C004,2026-08-06,No Response,2026-08-12,Completed
+F00008,CLG006,C004,2026-07-26,Registered,2026-08-06,Follow-up required
+F00009,CLG024,C003,2026-10-05,Not Interested,2026-10-17,Follow-up required
+F00010,CLG060,C003,2026-08-11,Interested,2026-08-22,Waiting for reply
+F00011,CLG014,C006,2026-09-09,Registered,2026-09-21,Follow-up required
+F00012,CLG006,C006,2026-10-11,No Response,2026-10-14,Completed
+F00013,CLG051,C006,2026-10-25,No Response,2026-10-28,Completed
+F00014,CLG016,C005,2026-10-09,Registered,2026-10-15,Waiting for reply
+F00015,CLG028,C003,2026-09-19,Interested,2026-09-30,Follow-up required
+F00016,CLG043,C002,2026-09-28,Not Interested,2026-10-06,Waiting for reply
+F00017,CLG041,C004,2026-10-17,Registered,2026-10-23,Follow-up required
+F00018,CLG048,C001,2026-09-25,Call Later,2026-09-28,Completed
+F00019,CLG049,C005,2026-10-17,Call Later,2026-10-24,Waiting for reply
+F00020,CLG024,C002,2026-09-07,Not Interested,2026-09-16,Follow-up required
+F00021,CLG008,C005,2026-09-30,Call Later,2026-10-03,Completed
+F00022,CLG025,C003,2026-09-17,Call Later,2026-09-23,Waiting for reply
+F00023,CLG022,C005,2026-10-15,Call Later,2026-10-17,Waiting for reply
+F00024,CLG010,C006,2026-10-19,Interested,2026-10-25,Completed
+F00025,CLG011,C001,2026-07-15,Registered,2026-07-25,Follow-up required
+F00026,CLG048,C001,2026-07-08,Not Interested,2026-07-19,Follow-up required
+F00027,CLG048,C002,2026-09-03,Interested,2026-09-09,Follow-up required
+F00028,CLG020,C005,2026-11-08,Interested,2026-11-16,Waiting for reply
+F00029,CLG052,C001,2026-10-27,Interested,2026-11-04,Follow-up required
+F00030,CLG042,C004,2026-07-28,Not Interested,2026-08-03,Waiting for reply
+F00031,CLG034,C005,2026-07-01,Not Interested,2026-07-07,Follow-up required
+F00032,CLG056,C003,2026-07-10,Interested,2026-07-19,Waiting for reply
+F00033,CLG052,C001,2026-09-09,Not Interested,2026-09-18,Completed
+F00034,CLG051,C003,2026-08-15,No Response,2026-08-19,Waiting for reply
+F00035,CLG045,C006,2026-07-19,Registered,2026-07-30,Waiting for reply
+F00036,CLG032,C003,2026-09-08,Interested,2026-09-12,Waiting for reply
+F00037,CLG035,C005,2026-08-17,No Response,2026-08-23,Completed
+F00038,CLG058,C006,2026-10-12,Call Later,2026-10-21,Follow-up required
+F00039,CLG020,C005,2026-08-10,Interested,2026-08-18,Completed
+F00040,CLG022,C001,2026-09-10,Registered,2026-09-18,Completed
+F00041,CLG056,C001,2026-09-20,Not Interested,2026-09-25,Follow-up required
+F00042,CLG025,C001,2026-10-16,Registered,2026-10-18,Follow-up required
+F00043,CLG026,C005,2026-08-23,Not Interested,2026-08-31,Follow-up required
+F00044,CLG059,C004,2026-10-24,No Response,2026-10-27,Completed
+F00045,CLG051,C004,2026-11-03,No Response,2026-11-15,Follow-up required
+F00046,CLG056,C002,2026-09-01,Not Interested,2026-09-08,Waiting for reply
+F00047,CLG049,C003,2026-10-30,Call Later,2026-11-06,Follow-up required
+F00048,CLG047,C002,2026-09-29,Registered,2026-10-11,Waiting for reply
+F00049,CLG024,C006,2026-09-23,No Response,2026-09-28,Completed
+F00050,CLG050,C002,2026-10-28,Interested,2026-10-30,Waiting for reply
+F00051,CLG046,C003,2026-09-25,Not Interested,2026-10-07,Waiting for reply
+F00052,CLG043,C005,2026-09-14,No Response,2026-09-24,Waiting for reply
+F00053,CLG060,C006,2026-07-23,No Response,2026-07-26,Completed
+F00054,CLG058,C006,2026-08-12,Interested,2026-08-14,Waiting for reply
+F00055,CLG027,C002,2026-08-15,No Response,2026-08-22,Completed
+F00056,CLG030,C006,2026-10-08,Registered,2026-10-11,Follow-up required
+F00057,CLG048,C003,2026-10-06,No Response,2026-10-16,Follow-up required
+F00058,CLG001,C004,2026-08-03,No Response,2026-08-11,Waiting for reply
+F00059,CLG055,C001,2026-08-04,Not Interested,2026-08-06,Follow-up required
+F00060,CLG054,C003,2026-08-06,Registered,2026-08-08,Completed
+F00061,CLG022,C006,2026-07-09,Interested,2026-07-14,Follow-up required
+F00062,CLG044,C003,2026-10-10,Registered,2026-10-20,Completed
+F00063,CLG014,C002,2026-09-13,Interested,2026-09-15,Completed
+F00064,CLG044,C006,2026-10-20,Registered,2026-10-23,Waiting for reply
+F00065,CLG021,C005,2026-10-20,Interested,2026-10-23,Completed
+F00066,CLG049,C004,2026-10-15,Interested,2026-10-17,Follow-up required
+F00067,CLG031,C005,2026-08-26,Not Interested,2026-08-31,Waiting for reply
+F00068,CLG022,C003,2026-10-07,Registered,2026-10-16,Completed
+F00069,CLG020,C002,2026-07-08,Call Later,2026-07-19,Waiting for reply
+F00070,CLG009,C006,2026-07-15,Registered,2026-07-17,Follow-up required
+F00071,CLG058,C004,2026-11-07,Registered,2026-11-17,Waiting for reply
+F00072,CLG056,C002,2026-10-04,Not Interested,2026-10-16,Waiting for reply
+F00073,CLG051,C003,2026-10-21,Interested,2026-10-25,Completed
+F00074,CLG045,C006,2026-07-05,Interested,2026-07-12,Completed
+F00075,CLG051,C002,2026-09-29,Not Interested,2026-10-02,Follow-up required
+F00076,CLG025,C005,2026-08-25,Interested,2026-08-27,Waiting for reply
+F00077,CLG040,C005,2026-09-30,No Response,2026-10-10,Waiting for reply
+F00078,CLG008,C004,2026-11-03,Registered,2026-11-11,Follow-up required
+F00079,CLG058,C003,2026-11-07,No Response,2026-11-15,Completed
+F00080,CLG042,C005,2026-07-10,Not Interested,2026-07-20,Completed
+F00081,CLG014,C004,2026-09-10,Not Interested,2026-09-15,Completed
+F00082,CLG036,C001,2026-07-23,Call Later,2026-07-28,Follow-up required
+F00083,CLG059,C005,2026-07-01,Call Later,2026-07-10,Completed
+F00084,CLG026,C004,2026-08-16,Not Interested,2026-08-23,Waiting for reply
+F00085,CLG037,C002,2026-10-29,Registered,2026-11-10,Completed
+F00086,CLG030,C003,2026-07-15,No Response,2026-07-20,Follow-up required
+F00087,CLG047,C005,2026-09-25,Call Later,2026-09-28,Waiting for reply
+F00088,CLG026,C005,2026-07-31,Not Interested,2026-08-02,Follow-up required
+F00089,CLG007,C004,2026-07-05,Call Later,2026-07-16,Follow-up required
+F00090,CLG022,C002,2026-08-03,Call Later,2026-08-07,Completed
+F00091,CLG056,C006,2026-09-28,Interested,2026-10-01,Follow-up required
+F00092,CLG006,C002,2026-08-27,Call Later,2026-08-31,Follow-up required
+F00093,CLG012,C003,2026-07-05,Interested,2026-07-15,Completed
+F00094,CLG052,C001,2026-09-03,No Response,2026-09-14,Follow-up required
+F00095,CLG033,C001,2026-08-02,Interested,2026-08-06,Waiting for reply
+F00096,CLG049,C002,2026-10-23,No Response,2026-10-26,Waiting for reply
+F00097,CLG009,C002,2026-11-07,No Response,2026-11-16,Follow-up required
+F00098,CLG002,C006,2026-09-07,Not Interested,2026-09-12,Waiting for reply
+F00099,CLG043,C006,2026-07-12,Registered,2026-07-20,Completed
+F00100,CLG060,C001,2026-09-02,Registered,2026-09-14,Completed
+F00101,CLG015,C003,2026-10-08,No Response,2026-10-10,Completed
+F00102,CLG005,C001,2026-09-30,Interested,2026-10-05,Follow-up required
+F00103,CLG023,C004,2026-08-22,Call Later,2026-08-25,Completed
+F00104,CLG035,C006,2026-08-06,Not Interested,2026-08-09,Waiting for reply
+F00105,CLG012,C002,2026-10-10,Not Interested,2026-10-14,Completed
+F00106,CLG016,C003,2026-09-07,Registered,2026-09-19,Waiting for reply
+F00107,CLG016,C002,2026-10-10,Interested,2026-10-21,Follow-up required
+F00108,CLG009,C005,2026-10-25,No Response,2026-11-04,Completed
+F00109,CLG010,C006,2026-08-12,Not Interested,2026-08-16,Follow-up required
+F00110,CLG043,C002,2026-08-12,Call Later,2026-08-20,Follow-up required
+F00111,CLG051,C004,2026-10-25,Not Interested,2026-11-03,Completed
+F00112,CLG038,C006,2026-08-14,Not Interested,2026-08-17,Follow-up required
+F00113,CLG028,C001,2026-09-29,Not Interested,2026-10-09,Follow-up required
+F00114,CLG017,C003,2026-08-06,No Response,2026-08-15,Follow-up required
+F00115,CLG020,C004,2026-09-03,Interested,2026-09-08,Completed
+F00116,CLG008,C001,2026-07-24,Not Interested,2026-08-02,Follow-up required
+F00117,CLG004,C003,2026-11-01,Not Interested,2026-11-06,Follow-up required
+F00118,CLG020,C002,2026-10-23,Registered,2026-11-02,Completed
+F00119,CLG052,C002,2026-07-07,Not Interested,2026-07-18,Waiting for reply
+F00120,CLG025,C005,2026-07-29,Interested,2026-08-08,Waiting for reply
+F00121,CLG018,C002,2026-08-07,Call Later,2026-08-15,Completed
+F00122,CLG027,C002,2026-08-25,Not Interested,2026-09-06,Completed
+F00123,CLG030,C003,2026-09-21,Interested,2026-09-28,Completed
+F00124,CLG002,C001,2026-07-17,Registered,2026-07-22,Follow-up required
+F00125,CLG056,C005,2026-10-17,Registered,2026-10-27,Follow-up required
+F00126,CLG005,C004,2026-10-29,Not Interested,2026-11-03,Follow-up required
+F00127,CLG035,C002,2026-09-25,Registered,2026-09-29,Waiting for reply
+F00128,CLG055,C002,2026-09-18,No Response,2026-09-25,Follow-up required
+F00129,CLG008,C005,2026-07-23,Interested,2026-07-25,Waiting for reply
+F00130,CLG004,C001,2026-10-24,Interested,2026-10-30,Follow-up required
+F00131,CLG057,C001,2026-10-23,Registered,2026-10-29,Completed
+F00132,CLG032,C001,2026-10-14,Not Interested,2026-10-21,Waiting for reply
+F00133,CLG055,C001,2026-11-04,Call Later,2026-11-15,Waiting for reply
+F00134,CLG034,C004,2026-09-05,Not Interested,2026-09-11,Follow-up required
+F00135,CLG027,C004,2026-08-10,Not Interested,2026-08-19,Completed
+F00136,CLG022,C003,2026-09-07,Registered,2026-09-14,Waiting for reply
+F00137,CLG002,C006,2026-11-07,Interested,2026-11-18,Completed
+F00138,CLG022,C001,2026-10-25,Call Later,2026-11-04,Follow-up required
+F00139,CLG052,C001,2026-10-02,Not Interested,2026-10-08,Follow-up required
+F00140,CLG049,C004,2026-07-27,Interested,2026-07-30,Follow-up required
+F00141,CLG023,C002,2026-09-03,Not Interested,2026-09-10,Waiting for reply
+F00142,CLG014,C003,2026-07-01,Not Interested,2026-07-04,Completed
+F00143,CLG051,C005,2026-09-17,No Response,2026-09-20,Waiting for reply
+F00144,CLG036,C004,2026-11-03,Registered,2026-11-05,Completed
+F00145,CLG049,C001,2026-09-13,Not Interested,2026-09-25,Completed
+F00146,CLG013,C004,2026-09-23,Interested,2026-09-25,Waiting for reply
+F00147,CLG058,C004,2026-09-14,Interested,2026-09-18,Waiting for reply
+F00148,CLG007,C005,2026-10-07,Interested,2026-10-17,Follow-up required
+F00149,CLG018,C004,2026-10-18,Not Interested,2026-10-23,Waiting for reply
+F00150,CLG044,C001,2026-10-19,Registered,2026-10-31,Follow-up required
+F00151,CLG039,C002,2026-08-04,Call Later,2026-08-09,Waiting for reply
+F00152,CLG058,C001,2026-08-20,Not Interested,2026-08-23,Waiting for reply
+F00153,CLG048,C005,2026-10-19,Registered,2026-10-29,Follow-up required
+F00154,CLG019,C004,2026-10-06,Call Later,2026-10-10,Follow-up required
+F00155,CLG057,C003,2026-10-12,Not Interested,2026-10-21,Follow-up required
+F00156,CLG056,C003,2026-09-01,Not Interested,2026-09-10,Waiting for reply
+F00157,CLG053,C001,2026-08-24,Not Interested,2026-09-03,Waiting for reply
+F00158,CLG009,C001,2026-10-25,No Response,2026-11-06,Completed
+F00159,CLG002,C004,2026-10-20,Call Later,2026-10-23,Completed
+F00160,CLG032,C006,2026-08-18,Interested,2026-08-26,Follow-up required
+F00161,CLG017,C001,2026-08-14,Call Later,2026-08-18,Waiting for reply
+F00162,CLG042,C003,2026-07-22,No Response,2026-07-28,Follow-up required
+F00163,CLG026,C003,2026-07-31,Interested,2026-08-09,Waiting for reply
+F00164,CLG046,C002,2026-11-08,Interested,2026-11-12,Completed
+F00165,CLG028,C003,2026-09-29,Call Later,2026-10-08,Waiting for reply
+F00166,CLG001,C003,2026-09-14,Interested,2026-09-18,Completed
+F00167,CLG057,C004,2026-07-22,No Response,2026-07-29,Waiting for reply
+F00168,CLG042,C006,2026-07-06,Interested,2026-07-18,Follow-up required
+F00169,CLG060,C004,2026-07-07,Interested,2026-07-11,Waiting for reply
+F00170,CLG008,C004,2026-07-23,Not Interested,2026-07-25,Completed
+F00171,CLG056,C001,2026-07-08,Not Interested,2026-07-17,Completed
+F00172,CLG016,C004,2026-09-23,Interested,2026-10-05,Completed
+F00173,CLG060,C005,2026-08-06,Call Later,2026-08-16,Waiting for reply
+F00174,CLG034,C001,2026-09-24,No Response,2026-09-28,Follow-up required
+F00175,CLG057,C002,2026-07-21,Not Interested,2026-07-24,Waiting for reply
+F00176,CLG038,C005,2026-10-15,Interested,2026-10-27,Follow-up required
+F00177,CLG034,C006,2026-07-07,No Response,2026-07-15,Follow-up required
+F00178,CLG046,C004,2026-09-12,Interested,2026-09-19,Completed
+F00179,CLG057,C006,2026-08-10,Registered,2026-08-19,Follow-up required
+F00180,CLG010,C001,2026-09-21,No Response,2026-09-23,Completed

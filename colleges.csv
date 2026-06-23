@@ -1,0 +1,61 @@
+college_id,college_name,city,type,contact_person,phone,status
+CLG001,College 1,Karimnagar,Degree,Contact Person 1,9407064221,Registered
+CLG002,College 2,Hyderabad,Degree,Contact Person 2,9985039673,Contacted
+CLG003,College 3,Warangal,Degree,Contact Person 3,9995663702,Registered
+CLG004,College 4,Secunderabad,Engineering,Contact Person 4,9357515236,Registered
+CLG005,College 5,Hyderabad,Junior College,Contact Person 5,9784579981,Interested
+CLG006,College 6,Hyderabad,Junior College,Contact Person 6,9556569063,Registered
+CLG007,College 7,Karimnagar,Engineering,Contact Person 7,9806015534,Registered
+CLG008,College 8,Warangal,Engineering,Contact Person 8,9976236487,Interested
+CLG009,College 9,Warangal,Engineering,Contact Person 9,9757606717,Registered
+CLG010,College 10,Guntur,Junior College,Contact Person 10,9344245616,Not Interested
+CLG011,College 11,Guntur,Engineering,Contact Person 11,9206019499,Registered
+CLG012,College 12,Nizamabad,Degree,Contact Person 12,9904674021,Not Interested
+CLG013,College 13,Hyderabad,Junior College,Contact Person 13,9669602931,Registered
+CLG014,College 14,Vijayawada,Junior College,Contact Person 14,9262796876,Not Contacted
+CLG015,College 15,Hyderabad,Engineering,Contact Person 15,9798265770,Contacted
+CLG016,College 16,Nizamabad,Engineering,Contact Person 16,9471898459,Not Contacted
+CLG017,College 17,Guntur,Degree,Contact Person 17,9169776017,Not Interested
+CLG018,College 18,Vijayawada,Degree,Contact Person 18,9478715433,Contacted
+CLG019,College 19,Secunderabad,Degree,Contact Person 19,9290813014,Not Contacted
+CLG020,College 20,Guntur,Engineering,Contact Person 20,9655502562,Interested
+CLG021,College 21,Secunderabad,Junior College,Contact Person 21,9625205718,Contacted
+CLG022,College 22,Warangal,Degree,Contact Person 22,9920059170,Registered
+CLG023,College 23,Warangal,Junior College,Contact Person 23,9222741182,Not Contacted
+CLG024,College 24,Nizamabad,Junior College,Contact Person 24,9846616491,Contacted
+CLG025,College 25,Warangal,Degree,Contact Person 25,9597629994,Registered
+CLG026,College 26,Hyderabad,Junior College,Contact Person 26,9124150170,Contacted
+CLG027,College 27,Secunderabad,Degree,Contact Person 27,9695144266,Not Interested
+CLG028,College 28,Karimnagar,Engineering,Contact Person 28,9104176224,Registered
+CLG029,College 29,Warangal,Engineering,Contact Person 29,9418000125,Registered
+CLG030,College 30,Nizamabad,Engineering,Contact Person 30,9134481804,Registered
+CLG031,College 31,Vijayawada,Junior College,Contact Person 31,9594561415,Registered
+CLG032,College 32,Secunderabad,Degree,Contact Person 32,9896865428,Registered
+CLG033,College 33,Secunderabad,Engineering,Contact Person 33,9509068997,Not Contacted
+CLG034,College 34,Nizamabad,Junior College,Contact Person 34,9453642844,Contacted
+CLG035,College 35,Nizamabad,Engineering,Contact Person 35,9470293661,Registered
+CLG036,College 36,Hyderabad,Engineering,Contact Person 36,9167163665,Not Interested
+CLG037,College 37,Warangal,Engineering,Contact Person 37,9247350314,Registered
+CLG038,College 38,Guntur,Degree,Contact Person 38,9210037784,Not Interested
+CLG039,College 39,Warangal,Degree,Contact Person 39,9132608281,Contacted
+CLG040,College 40,Secunderabad,Degree,Contact Person 40,9674408278,Registered
+CLG041,College 41,Nizamabad,Degree,Contact Person 41,9963955438,Interested
+CLG042,College 42,Secunderabad,Junior College,Contact Person 42,9977149576,Contacted
+CLG043,College 43,Karimnagar,Junior College,Contact Person 43,9456544733,Registered
+CLG044,College 44,Karimnagar,Engineering,Contact Person 44,9343528314,Not Interested
+CLG045,College 45,Guntur,Junior College,Contact Person 45,9752872380,Contacted
+CLG046,College 46,Secunderabad,Degree,Contact Person 46,9441349121,Registered
+CLG047,College 47,Secunderabad,Engineering,Contact Person 47,9530137822,Contacted
+CLG048,College 48,Warangal,Engineering,Contact Person 48,9278159464,Not Interested
+CLG049,College 49,Karimnagar,Junior College,Contact Person 49,9121797388,Registered
+CLG050,College 50,Vijayawada,Engineering,Contact Person 50,9723041127,Contacted
+CLG051,College 51,Nizamabad,Degree,Contact Person 51,9746262810,Registered
+CLG052,College 52,Warangal,Junior College,Contact Person 52,9317617131,Not Contacted
+CLG053,College 53,Guntur,Junior College,Contact Person 53,9922685770,Contacted
+CLG054,College 54,Warangal,Junior College,Contact Person 54,9639521048,Interested
+CLG055,College 55,Karimnagar,Engineering,Contact Person 55,9273723610,Contacted
+CLG056,College 56,Secunderabad,Junior College,Contact Person 56,9315216837,Not Contacted
+CLG057,College 57,Vijayawada,Degree,Contact Person 57,9462987579,Registered
+CLG058,College 58,Guntur,Engineering,Contact Person 58,9725063141,Not Contacted
+CLG059,College 59,Nizamabad,Engineering,Contact Person 59,9848449871,Registered
+CLG060,College 60,Secunderabad,Engineering,Contact Person 60,9993271850,Registered

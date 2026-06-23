@@ -1,0 +1,11 @@
+event_id,event_name,category,fee,capacity
+E001,Hackathon,Technical,499,200
+E002,Robo Race,Technical,299,150
+E003,Ideathon,Management,199,120
+E004,Dance Battle,Cultural,399,250
+E005,Music Night,Cultural,599,500
+E006,Quiz,Literary,149,180
+E007,Gaming Arena,Fun,299,300
+E008,Startup Pitch,Business,399,100
+E009,Treasure Hunt,Fun,199,250
+E010,CP Contest,Technical,249,180
